@@ -3,6 +3,10 @@ The config make look a bit confusing at first, but it is fairly simple if you un
 ## "servers" property
 The servers property is an array [] of Listen Servers. Listen Servers define what public port (like 7777) will route to what local Terraria Server (say 6777), where 7777 is publicly accessible and 6777 is not. It is important that you do not allow people to join directly (6777 in the example) as they will not be able to switch Dimensions.
 
+So essentially I just described
+Dimensions (port 7777)
+Terraria Server (port 6777, firewalled)
+
 The example above would look like this:
 ```
 servers: [

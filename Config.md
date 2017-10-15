@@ -61,18 +61,20 @@ If someone connects to 7777 they will start on the Build server. However, they c
 
 The last part of servers is the option to distribute new connections to different Terraria Servers. In the below config, if someone connects on 7777 they will first be routed to `Fun Server` but then the next person to connect will go to `Fun Server Mirror`. Each time a new connection comes through it will be routed to the Terraria Server with the least amount of players. Meaning if both have a capacity of 10, then they will both reach 10 at around the same time, when about 20 people have joined.
 
+However, people can switch to the other by doing /funserver or /funservermirror.
+
 ```
 servers: [
     {
         listenPort: 7777,
         routingServers: [
             {
-                name: "Fun Server",
+                name: "FunServer",
                 serverIP: "127.0.0.1",
                 serverPort: 6777
             },
             {
-                name: "Fun Server Mirror",
+                name: "FunServerMirror",
                 serverIP: "127.0.0.1",
                 serverPort: 6778
             },

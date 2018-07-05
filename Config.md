@@ -1,4 +1,4 @@
-The config make look a bit confusing at first, but it is fairly simple if you understand the structure. The format is essentially JSON but the file itself is a JS file as it allows the use of comments (and more code if you wanted to do that).
+The config may look a bit confusing at first, but it is fairly simple if you understand the structure. The format is essentially JSON but the file itself is a JS file as it allows the use of comments (and more code if you wanted to do that).
 
 ## "servers" property
 The servers property is an array [] of Listen Servers. Listen Servers define what public port (like 7777) will route to what local Terraria Server (say 6777), where 7777 is publicly accessible and 6777 is not. It is important that you do not allow people to join directly (6777 in the example) as they will not be able to switch Dimensions.

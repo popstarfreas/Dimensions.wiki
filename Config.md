@@ -117,3 +117,20 @@ servers: [
 As dimensions allows you to use multiple individual Terraria servers as though they were one, it may also be useful for applications to get the total count of players, for example, some server lists can use the tShock REST API to do just that. Dimensions provides a basic replica of the endpoint "/v2/status" from tShock to enable applications to get this information.
 
 This is specified by the `restApi: {` part of the config. It needs to be set to `enabled: true,` and you need to make sure the port will be accessible to whatever application intends to use it. Some of the other information may also be useful to edit for server lists that can display it. These are listed inside the `response: {` part, and you are free to manipulate these values to what is best suited for your server.
+
+## Vanilla
+Adding the `vanilla: true` option to a routing server allows players to join a vanilla server through dimensions. However, this option prevents dimensions from sending the dimensions IP packet to the server, meaning IP bans will not be effective.
+
+```js
+"use strict"
+exports.ConfigSettings = {
+    servers: [
+        {
+            listenPort: 7777,
+            routingServers: [{
+                name: "lobby",
+                serverIP: "127.0.0.1",
+                serverPort: 6777,
+                vanilla: true,
+            }]    
+        },
